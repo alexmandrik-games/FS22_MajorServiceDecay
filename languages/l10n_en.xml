@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<translationContributors/>
+	<texts>
+		<!-- Same key as FS22_MajorService: after a service we refresh the button from this mod's i18n. -->
+		<text name="ui_major_service_button" text="Service (%s)"/>
+		<text name="ui_msl_services_done" text="Major services done"/>
+		<text name="ui_msl_effectiveness" text="Service effectiveness"/>
+		<text name="ui_msl_effectiveness_value" text="%d%%"/>
+		<text name="ui_msl_services_estimated" text="%d (estimated)"/>
+		<text name="ui_msl_warn_uneconomical" text="Further majors are unlikely to be economical"/>
+	</texts>
+</l10n>

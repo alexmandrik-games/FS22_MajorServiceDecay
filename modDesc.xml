@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="80">
+	<author>Alex Mandrik</author>
+	<version>1.0.0.0</version>
+	<title>
+		<en>Major Service Decay</en>
+		<hu>Major Service Romlás</hu>
+		<de>Major Service Verfall</de>
+	</title>
+	<description>
+		<en><![CDATA[Addon for Major Service. Each major service becomes less effective and more expensive, so machines eventually need replacing. No hard service cap — economics force the choice.
+
+Requires: FS22_MajorService
+Tune curves in config.lua.
+]]>
+		</en>
+		<hu><![CDATA[Addon a Major Service modhoz. Minden major service egyre kevésbé hatékony és drágább, így egy idő után cserélni kell a gépet. Nincs kemény limit — a gazdaságosság kényszerít.
+
+Szükséges: FS22_MajorService
+A görbék a config.lua-ban állíthatók.
+]]>
+		</hu>
+	</description>
+	<iconFilename>icon_MajorServiceDecay.dds</iconFilename>
+	<l10n filenamePrefix="languages/l10n" />
+	<multiplayer supported="true"/>
+	<dependencies>
+		<dependency>FS22_MajorService</dependency>
+	</dependencies>
+	<extraSourceFiles>
+		<sourceFile filename="config.lua"/>
+		<sourceFile filename="MajorServiceDecay.lua"/>
+		<sourceFile filename="register.lua"/>
+	</extraSourceFiles>
+</modDesc>

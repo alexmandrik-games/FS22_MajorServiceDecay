@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<GUI name="msl_statusDetails">
+	<GuiElement type="empty" profile="workshopDetailRow">
+		<GuiElement type="text" profile="workshopDetailRowLabel" id="mslServicesTitle" text="$l10n_ui_msl_services_done" />
+		<GuiElement type="text" profile="workshopDetailRowValue" id="mslServicesText" />
+	</GuiElement>
+	<GuiElement type="empty" profile="workshopDetailRow">
+		<GuiElement type="text" profile="workshopDetailRowLabel" id="mslEffTitle" text="$l10n_ui_msl_effectiveness" />
+		<GuiElement type="text" profile="workshopDetailRowValue" id="mslEffText" />
+	</GuiElement>
+	<GuiElement type="empty" profile="workshopDetailRow">
+		<GuiElement type="text" profile="workshopDetailRowValue" id="mslWarnText" />
+	</GuiElement>
+</GUI>
